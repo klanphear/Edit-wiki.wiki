@@ -1,3 +1,3 @@
-Let's learn about headers.
+Pick a topic.
 ***
-[Headers](https://github.com/klanphear/Tutorial/wiki/Headers)
+* [Headers](https://github.com/klanphear/Tutorial/wiki/Headers)
