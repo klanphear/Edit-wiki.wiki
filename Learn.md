@@ -4,4 +4,4 @@ Pick a topic.
 * [Headers](https://github.com/klanphear/Tutorial/wiki/Headers)
 * [Blockquotes ](https://github.com/klanphear/Tutorial/wiki/Blockquotes)
 * [Lists](https://github.com/klanphear/Tutorial/wiki/Lists)
-* [Code Blocks](https://github.com/klanphear/Tutorial/wiki/Code Blocks)
+* [Code Blocks](https://github.com/klanphear/Tutorial/wiki/Code_Blocks)
