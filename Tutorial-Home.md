@@ -9,4 +9,4 @@ If you don't have one then click link below.
 
 * [Create new page](https://github.com/klanphear/Tutorial/wiki/new)
 
-[Page 1](https://github.com/klanphear/Tutorial/wiki/Page-1)
+[Learn](https://github.com/klanphear/Tutorial/wiki/Learn)
