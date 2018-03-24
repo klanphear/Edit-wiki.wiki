@@ -7,12 +7,5 @@ Markdown supports two header formats. The wiki editor uses the “atx’-style h
 ### This is a header with 3 \###
 #### This is a header with 4 \####
 
-***
-## Paragraph
-To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
 
-***
-## Blockquotes 
-> Markdown creates blockquotes email-style by prefixing each line with the >. This looks best if you decide to hard-wrap text and prefix each line with a > character, but Markdown supports just putting > before your paragraph.
 
