@@ -5,3 +5,4 @@ Pick a topic.
 * [Blockquotes ](https://github.com/klanphear/Tutorial/wiki/Blockquotes)
 * [Lists](https://github.com/klanphear/Tutorial/wiki/Lists)
 * [Code Blocks](https://github.com/klanphear/Tutorial/wiki/Code_Blocks)
+* [Horizontal Rules](https://github.com/klanphear/Tutorial/wiki/Horizontal_Rules)
