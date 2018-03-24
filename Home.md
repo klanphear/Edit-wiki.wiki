@@ -1,1 +1,1 @@
-Welcome click on the Tutorial wiki in sidebar!
+Welcome! Click on the Tutorial wiki in sidebar!
