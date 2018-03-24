@@ -2,8 +2,9 @@
 
 This is my first wiki ever so bear with me as I learn and create.  
 
-We will start by clicking on the wiki icon located in a created repository.  
+We will start by clicking on the wiki icon located in a created repository. 
+If you don't have one then click link below. 
 
-Create repository 
+Create repository [create new repository](https://github.com/new)
 
 [Page 1](https://github.com/klanphear/Tutorial/wiki/Page-1)
