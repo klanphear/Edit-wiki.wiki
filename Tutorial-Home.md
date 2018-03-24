@@ -7,4 +7,6 @@ If you don't have one then click link below.
 
 Create repository [create new repository](https://github.com/new)
 
+[Create new page](https://github.com/klanphear/Tutorial/wiki/Tutorial-Home/new)
+
 [Page 1](https://github.com/klanphear/Tutorial/wiki/Page-1)
