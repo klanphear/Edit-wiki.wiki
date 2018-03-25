@@ -4,3 +4,4 @@ Horizontal rules are created by placing three or more hyphens, asterisks or unde
 
 ---
 
+[back](https://github.com/klanphear/Edit-wiki/wiki/Learn)
