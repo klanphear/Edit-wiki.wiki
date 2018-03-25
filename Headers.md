@@ -7,5 +7,4 @@ Markdown supports two header formats. The wiki editor uses the “atx’-style h
 ### This is a header with 3 \###
 #### This is a header with 4 \####
 
-
-
+[back](https://github.com/klanphear/Edit-wiki/wiki/Learn)
