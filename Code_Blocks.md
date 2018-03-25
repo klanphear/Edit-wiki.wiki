@@ -11,3 +11,5 @@ Markdown wraps code blocks in pre-formatted tags to preserve indentation in your
     do
     print(key, value)
     end
+
+[back](https://github.com/klanphear/Edit-wiki/wiki/Learn)
