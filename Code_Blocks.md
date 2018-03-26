@@ -38,13 +38,17 @@ end
 ```
 ***
 
-**Do Not use the backslashes when writing Markdown below!!!**
+**do not use the escape modifiers (\\) when writing code block below!!!**  
+**only use the backticks to surround code**
 ```
 \```
-this is a 3 backticks layout.
-There are backticks surrounding this code block!!
-these backticks are shown to you using the escape modifier (\).
-**do not use the escape modifiers (\) when writing code block!!!**
+
+array = {"Lua", "Tutorial"}
+    
+for key,value in ipairs(array) 
+do
+print(key, value)
+end 
 \```
 ```
 
