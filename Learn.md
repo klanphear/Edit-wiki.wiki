@@ -7,3 +7,4 @@
 * [Code Blocks](https://github.com/klanphear/Tutorial/wiki/Code_Blocks)
 * [Horizontal Rules](https://github.com/klanphear/Tutorial/wiki/Horizontal_Rules)
 * [Links](https://github.com/klanphear/Tutorial/wiki/Links)
+* [Emphasis](https://github.com/klanphear/Tutorial/wiki/Emphasis)
